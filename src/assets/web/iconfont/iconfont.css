@@ -1,0 +1,263 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 4216827 */
+  src: url('iconfont.woff2?t=1693470445974') format('woff2'),
+       url('iconfont.woff?t=1693470445974') format('woff'),
+       url('iconfont.ttf?t=1693470445974') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-logout:before {
+  content: "\e64b";
+}
+
+.icon-shangchuan:before {
+  content: "\e60c";
+}
+
+.icon-yunduanshangchuan:before {
+  content: "\ec1d";
+}
+
+.icon-yunshangchuan:before {
+  content: "\eb2c";
+}
+
+.icon-zonghekongzhitai:before {
+  content: "\e692";
+}
+
+.icon-kongzhitai:before {
+  content: "\e62c";
+}
+
+.icon-menu_kongzhitai:before {
+  content: "\e74f";
+}
+
+.icon-kongzhitai1:before {
+  content: "\e667";
+}
+
+.icon-python:before {
+  content: "\e664";
+}
+
+.icon-model:before {
+  content: "\e66e";
+}
+
+.icon-jar:before {
+  content: "\e639";
+}
+
+.icon-EXE:before {
+  content: "\e612";
+}
+
+.icon-kezhihangwenjian-exe:before {
+  content: "\e6f7";
+}
+
+.icon-pdf:before {
+  content: "\e638";
+}
+
+.icon-suanfamoxing:before {
+  content: "\e62f";
+}
+
+.icon-MD:before {
+  content: "\e61a";
+}
+
+.icon-zu:before {
+  content: "\e615";
+}
+
+.icon-excel:before {
+  content: "\e63e";
+}
+
+.icon-ppt:before {
+  content: "\e63f";
+}
+
+.icon-word:before {
+  content: "\e640";
+}
+
+.icon-excel-ext:before {
+  content: "\e603";
+}
+
+.icon-ppt1:before {
+  content: "\e806";
+}
+
+.icon-zip-full:before {
+  content: "\ea4a";
+}
+
+.icon-zip:before {
+  content: "\e600";
+}
+
+.icon-alimt:before {
+  content: "\e8c3";
+}
+
+.icon-face:before {
+  content: "\e8c4";
+}
+
+.icon-Image:before {
+  content: "\e8c6";
+}
+
+.icon-imagesearch:before {
+  content: "\e8c7";
+}
+
+.icon-learn:before {
+  content: "\e8c8";
+}
+
+.icon-lvwang:before {
+  content: "\e8ca";
+}
+
+.icon-nlp:before {
+  content: "\e8cb";
+}
+
+.icon-nls:before {
+  content: "\e8cc";
+}
+
+.icon-ocr:before {
+  content: "\e8cd";
+}
+
+.icon-nlsservice:before {
+  content: "\e8d5";
+}
+
+.icon-nlsasrcustommodel:before {
+  content: "\e8d6";
+}
+
+.icon-nlsfilebag:before {
+  content: "\e8d7";
+}
+
+.icon-nlsasrbag:before {
+  content: "\e8d8";
+}
+
+.icon-nlsttsbag:before {
+  content: "\e8d9";
+}
+
+.icon-nlsshortasrbag:before {
+  content: "\e8da";
+}
+
+.icon-mtsmultimod:before {
+  content: "\e8db";
+}
+
+.icon-mtscover:before {
+  content: "\e8dc";
+}
+
+.icon-mtsproduce:before {
+  content: "\e8dd";
+}
+
+.icon-mtsdna:before {
+  content: "\e8de";
+}
+
+.icon-mtscensor:before {
+  content: "\e8df";
+}
+
+.icon-mtsai:before {
+  content: "\e8e0";
+}
+
+.icon-nlpws:before {
+  content: "\e8e1";
+}
+
+.icon-nlpra:before {
+  content: "\e8e2";
+}
+
+.icon-nlpner:before {
+  content: "\e8e3";
+}
+
+.icon-nlpsa:before {
+  content: "\e8e4";
+}
+
+.icon-nlpie:before {
+  content: "\e8e5";
+}
+
+.icon-nlpke:before {
+  content: "\e8e6";
+}
+
+.icon-nlptc:before {
+  content: "\e8e7";
+}
+
+.icon-nlpaddress:before {
+  content: "\e8e8";
+}
+
+.icon-nlppos:before {
+  content: "\e8e9";
+}
+
+.icon-cityvisual:before {
+  content: "\e8f6";
+}
+
+.icon-nlpautoml:before {
+  content: "\e91e";
+}
+
+.icon-rsimganalys:before {
+  content: "\e930";
+}
+
+.icon-airec:before {
+  content: "\e933";
+}
+
+.icon-multimediaai:before {
+  content: "\e934";
+}
+
+.icon-iqa:before {
+  content: "\e936";
+}
+
+.icon-hologram:before {
+  content: "\e938";
+}
+
+.icon-retailir:before {
+  content: "\e939";
+}
+

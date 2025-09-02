@@ -1,0 +1,75 @@
+@colorGreen: #009900;
+@imageSize: 128px;
+
+.float-right {
+  float: right;
+}
+
+.mr32 {
+  margin-right: 32px;
+}
+
+.fileListWrapper {
+  border: 1px solid #efefef;
+  margin-left: 24px;
+  overflow-y: scroll;
+
+  ul {
+    margin: 0;
+    padding: 0;
+
+    li {
+      list-style: none;
+      padding-left: 12px;
+      padding-bottom: 4px;
+      user-select: none;
+      cursor: pointer;
+
+      &.active {
+        background-color: #e0ecfa;
+      }
+
+      &:hover {
+        background-color: #efefef;
+      }
+
+      &.ok {
+        color: @colorGreen;
+      }
+    }
+  }
+}
+
+.fileManager {
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 0;
+  width: 100%;
+
+
+
+  .pic {
+    width: @imageSize;
+    height: @imageSize;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size: cover;
+  }
+
+  .fileName{
+    width: @imageSize;
+    margin-top: 4px;
+    text-align: center;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .ok {
+    color: @colorGreen;
+  }
+}
